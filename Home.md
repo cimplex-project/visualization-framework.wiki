@@ -5,7 +5,7 @@ Welcome to the visualization-framework wiki!
 The main idea of our project is to enable users to quickly build their own visual analysis system. Basically, one can connect to different datasets, choose multiple visualizations of choice and generate a web-based system that runs on the desktop, on tablets, smartphones, on wall-size displays, and even on VR/AR devices.
 
 There exist different layers of usage: 
-* Users can use a configuration to visually customize their setting based on existing packages (different data connectors, visualizations, layout options).
+* Users can use a [configuration framework](https://github.com/cimplex-project/cimplex-configurator) to visually customize their setting based on existing packages (different data connectors, visualizations, layout options).
 * Users with moderate programming knowledge can configure the look and feels and visual mappings to further customize the outcome
 * Developers can quickly add new data connectors to load their own dataset, and add new visualizations.
 * Project contributors can extend the core parts of the framework to allow for further interactions, multi-device usage, etc.
@@ -19,4 +19,4 @@ You may start by cloning the repository and running the integrated server to exp
 # How to set everything up?
 Please have a look at the readme file of this repository which gives installation instructions.
 There is also further information in the _docs_ folder.
-In addition, the [configuration framework](https://github.com/cimplex-project/cimplex-configurator)reduces the time to configure and deploy a custom version of the visualization framework including all data and simulation services.
+In addition, the [configuration framework](https://github.com/cimplex-project/cimplex-configurator) reduces the time to configure and deploy a custom version of the visualization framework including all data and simulation services.
