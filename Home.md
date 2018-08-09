@@ -1,4 +1,4 @@
-Welcome to the visualization-framework wiki!
+Welcome to the Visualization Framework wiki!
 
 
 # What is the Visualization Framework for?
