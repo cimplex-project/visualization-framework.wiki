@@ -16,7 +16,7 @@ Considering you want to visually explore your data and do not want to start prog
  
 You may start by cloning the repository and running the integrated server to explore the basic components. As a next step you can modify an existing data connector to load your data (e.g. from file or webservice). You can then customize the configuration files to tailor the layout, look and feels, visualizations, etc. to your choice. And finally - you have created your own web-based full-fledged visual analysis system. Lastly, you can host your system on a webserver to make it accessible for, e.g., everybody, your company, subgroup, etc on different devices.
 
-# How to set up everything
+# How to set everything up?
 Please have a look at the readme file of this repository which gives installation instructions.
 There is also further information in the _docs_ folder.
 In addition, the [configuration framework](https://github.com/cimplex-project/cimplex-configurator)reduces the time to configure and deploy a custom version of the visualization framework including all data and simulation services.
