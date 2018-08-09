@@ -15,13 +15,15 @@
 * [Basic Interactions](https://github.com/cimplex-project/visualization-framework/wiki/)
 * [Multi-Device Interaction](https://github.com/cimplex-project/visualization-framework/wiki/)
 
-### Customization
+### Customization & Development
 * [Datasets](https://github.com/cimplex-project/visualization-framework/wiki/)
 * [Layouts](https://github.com/cimplex-project/visualization-framework/wiki/)
 * [Look and Feel](https://github.com/cimplex-project/visualization-framework/wiki/)
+* [Views](https://github.com/cimplex-project/visualization-framework/wiki/)
+* [Core](https://github.com/cimplex-project/visualization-framework/wiki/)
 
 ### Installation
 * [Step-by-step](https://github.com/cimplex-project/visualization-framework/wiki/)
 
-## Usage
+### Usage
 * [Devices](https://github.com/cimplex-project/visualization-framework/wiki/)
