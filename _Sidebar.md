@@ -1,1 +1,1 @@
-[Visualization Components](Visualization Components)
+[Visualizations](https://github.com/cimplex-project/visualization-framework/wiki/)
