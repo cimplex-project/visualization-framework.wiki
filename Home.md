@@ -18,5 +18,5 @@ You may start by cloning the repository and running the integrated server to exp
 
 # How to set everything up?
 Please have a look at the readme file of this repository which gives installation instructions.
-There is also further information in the _docs_ folder.
+There is also further information in the [docs](https://github.com/cimplex-project/visualization-framework/tree/master/docs) folder.
 In addition, the [configuration framework](https://github.com/cimplex-project/cimplex-configurator) reduces the time to configure and deploy a custom version of the visualization framework including all data and simulation services.
