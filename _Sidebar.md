@@ -20,5 +20,8 @@
 * [Layouts](https://github.com/cimplex-project/visualization-framework/wiki/)
 * [Look and Feel](https://github.com/cimplex-project/visualization-framework/wiki/)
 
+### Installation
+* [Step-by-step](https://github.com/cimplex-project/visualization-framework/wiki/)
+
 ## Usage
 * [Devices](https://github.com/cimplex-project/visualization-framework/wiki/)
