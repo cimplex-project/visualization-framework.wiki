@@ -16,7 +16,7 @@
 ## Usage
 * [Devices](https://github.com/cimplex-project/visualization-framework/wiki/)
 
-## Exploratories/Showroom
+## Showroom
 * [Mobility](https://github.com/cimplex-project/visualization-framework/wiki/)
 * [Science Network](https://github.com/cimplex-project/visualization-framework/wiki/)
 * [Epidemic Spreading](https://github.com/cimplex-project/visualization-framework/wiki/)
