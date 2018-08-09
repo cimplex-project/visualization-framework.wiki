@@ -9,7 +9,7 @@
 * [GraphML Demo](https://github.com/cimplex-project/visualization-framework/wiki/)
 
 ## Visualizations
-* [Visualizations](https://github.com/cimplex-project/visualization-framework/wiki/)
+* [Existing Views](https://github.com/cimplex-project/visualization-framework/wiki/)
 
 ### Interaction
 * [Basic Interactions](https://github.com/cimplex-project/visualization-framework/wiki/)
